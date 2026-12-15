@@ -189,5 +189,102 @@ val enablePremiumPatch = bytecodePatch(
         if (!prefsPatched) {
             throw PatchException("Droplert: UserPreferences constructor not found.")
         }
+
+        // 5. Neutralize the app's own install-age/signature gate (Loe3;b(Context)Z).
+        //    On a re-signed / modified install the signing-certificate probe (Loe3;a)
+        //    returns firstInstallTime instead of 0. Once that install is older than 3 days
+        //    and the Firebase kill-switch is off, Loe3;b flips true and every `!oe3.b(...)`
+        //    premium check fails: r63.g() (PremiumLimits / add-product gates), r63.h() and
+        //    p4.a() (ad-free state). Force it false so updates keep working.
+        var installGateType: String? = null
+        classDefForEach { classDef ->
+            if (installGateType != null) return@classDefForEach
+            val signatureProbe = classDef.methods.any { method ->
+                method.name == "a" &&
+                    method.parameterTypes.size == 1 &&
+                    method.parameterTypes.first().toString() == "Landroid/content/Context;" &&
+                    method.returnType == "J" &&
+                    method.instructionsOrNull?.any { insn ->
+                        insn.getReference<StringReference>()?.string == "SHA-256"
+                    } == true
+            }
+            val boolGate = classDef.methods.any { method ->
+                method.name == "b" &&
+                    method.parameterTypes.size == 1 &&
+                    method.parameterTypes.first().toString() == "Landroid/content/Context;" &&
+                    method.returnType == "Z"
+            }
+            if (signatureProbe && boolGate) installGateType = classDef.type
+        }
+        val installGate = installGateType
+            ?: throw PatchException("Droplert: install-age signature gate not found.")
+        var installGatePatched = false
+        classDefForEach { classDef ->
+            if (classDef.type != installGate) return@classDefForEach
+            for (method in mutableClassDefBy(classDef).methods) {
+                if (method.name == "b" &&
+                    method.parameterTypes.size == 1 &&
+                    method.parameterTypes.first().toString() == "Landroid/content/Context;" &&
+                    method.returnType == "Z"
+                ) {
+                    method.returnEarly(false)
+                    installGatePatched = true
+                }
+            }
+        }
+        if (!installGatePatched) {
+            throw PatchException("Droplert: install-age signature gate method not found.")
+        }
+        logger.info("Droplert: signature/install-age gate forced false.")
+
+        // 6. Force the premium-limits gate r63.g()Z true. It feeds r63.e() (PremiumLimits)
+        //    and the add-product / upgrade-prompt checks in the main ViewModel.
+        val limitsTypes = mutableSetOf<String>()
+        classDefForEach { classDef ->
+            val isPremiumLimits = classDef.methods.any { method ->
+                method.name == "toString" &&
+                    method.instructionsOrNull?.any {
+                        it.getReference<StringReference>()?.string == "PremiumLimits(tier="
+                    } == true
+            }
+            if (isPremiumLimits) limitsTypes.add(classDef.type)
+        }
+        if (limitsTypes.isEmpty()) {
+            throw PatchException("Droplert: PremiumLimits class not found.")
+        }
+        var limitsGateType: String? = null
+        classDefForEach { classDef ->
+            if (limitsGateType != null) return@classDefForEach
+            val returnsLimits = classDef.methods.any { method ->
+                method.name == "e" &&
+                    method.parameterTypes.isEmpty() &&
+                    method.returnType in limitsTypes
+            }
+            val hasGate = classDef.methods.any { method ->
+                method.name == "g" &&
+                    method.parameterTypes.isEmpty() &&
+                    method.returnType == "Z"
+            }
+            if (returnsLimits && hasGate) limitsGateType = classDef.type
+        }
+        val limitsGate = limitsGateType
+            ?: throw PatchException("Droplert: PremiumLimits gate class not found.")
+        var limitsGatePatched = false
+        classDefForEach { classDef ->
+            if (classDef.type != limitsGate) return@classDefForEach
+            for (method in mutableClassDefBy(classDef).methods) {
+                if (method.name == "g" &&
+                    method.parameterTypes.isEmpty() &&
+                    method.returnType == "Z"
+                ) {
+                    method.returnEarly(true)
+                    limitsGatePatched = true
+                }
+            }
+        }
+        if (!limitsGatePatched) {
+            throw PatchException("Droplert: PremiumLimits gate method not found.")
+        }
+        logger.info("Droplert: premium-limits gate forced true.")
     }
 }

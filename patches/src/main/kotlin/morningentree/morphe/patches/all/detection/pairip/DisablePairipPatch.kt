@@ -11,6 +11,7 @@ private const val SIGNATURE_CHECK = "Lcom/pairip/SignatureCheck;"
 private const val LICENSE_CLIENT = "Lcom/pairip/licensecheck/LicenseClient;"
 private const val LICENSE_ACTIVITY = "Lcom/pairip/licensecheck/LicenseActivity;"
 private const val RESPONSE_VALIDATOR = "Lcom/pairip/licensecheck/ResponseValidator;"
+private const val LICENSE_RESPONSE_HELPER = "Lcom/pairip/licensecheck/LicenseResponseHelper;"
 private const val VM_RUNNER = "Lcom/pairip/VMRunner;"
 private const val STARTUP_LAUNCHER = "Lcom/pairip/StartupLauncher;"
 
@@ -21,12 +22,26 @@ private val LICENSE_CLIENT_VOID = setOf(
     "checkLicense",
     "initializeLicenseCheck",
     "connectToLicensingService",
+    "bindToLicensingService",
     "processResponse",
     "startPaywallActivity",
+    "startLicenseActivity",
+    "scheduleAppShutdown",
+    "handleTrialEnd",
+    "checkLicenseInternal",
+    "startErrorDialogActivity",
+    "stopTrial",
+    "onLicenseCheckTimeout",
+    "initiateFreshLicensingServiceConnection",
+    "retryOrThrow",
+    "reportSuccessfulLicenseCheck",
+    "scheduleRepeatedLicenseCheck",
+    "unbindFromLicensingService",
 )
 private val LICENSE_CLIENT_TRUE = setOf("performLocalInstallerCheck")
 
 private val LICENSE_ACTIVITY_VOID = setOf(
+    "onStart",
     "closeApp",
     "exitApp",
     "closeAllTasks",
@@ -35,6 +50,8 @@ private val LICENSE_ACTIVITY_VOID = setOf(
     "logAndShowErrorDialog",
 )
 
+// ResponseValidator is used by older Pairip builds; LicenseResponseHelper is the same
+// class in newer builds (and is the one Droplert 2.7.1 ships). Match hoodles' approach.
 private val RESPONSE_VALIDATOR_VOID = setOf("validateResponse")
 
 @Suppress("unused")
@@ -64,6 +81,7 @@ val disablePairipPatch = bytecodePatch(
             LICENSE_CLIENT to LICENSE_CLIENT_VOID,
             LICENSE_ACTIVITY to LICENSE_ACTIVITY_VOID,
             RESPONSE_VALIDATOR to RESPONSE_VALIDATOR_VOID,
+            LICENSE_RESPONSE_HELPER to RESPONSE_VALIDATOR_VOID,
         )
 
         val trueMethods = mapOf(
