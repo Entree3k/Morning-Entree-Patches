@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.22.0",
+  "version": "1.23.0",
   "patches": [
     {
       "name": "Always incognito mode",
@@ -423,7 +423,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "7.4.2",
+              "version": "7.6.4",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -581,7 +581,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "2.2.1",
+              "version": "2.7.1",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -655,7 +655,9 @@
       "name": "Enable Premium",
       "description": "Unlocks Gradient Weather Premium. Use With Spoof Install Source",
       "default": true,
-      "dependencies": [],
+      "dependencies": [
+        "BytecodePatch"
+      ],
       "compatiblePackages": [
         {
           "packageName": "com.subtlesignals.gradientweather",
@@ -666,7 +668,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "1.1.1",
+              "version": "1.3.6",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -826,6 +828,7 @@
       "description": "Unlocks Ling Pro",
       "default": true,
       "dependencies": [
+        "RawResourcePatch",
         "RawResourcePatch"
       ],
       "compatiblePackages": [
@@ -838,7 +841,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "8.4.4",
+              "version": "8.9.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -917,6 +920,34 @@
           "targets": [
             {
               "version": "5.65.9",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Enable Premium",
+      "description": "Unlocks Momentum Plus by forcing the RevenueCat \"plus\" entitlement check and app-wide Plus state true.",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "shub39.momentum.play",
+          "name": "Momentum",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#E0553F",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "1.9.2-play",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -1468,14 +1499,14 @@
       "compatiblePackages": [
         {
           "packageName": "com.aeroloom.fylofilemanager",
-          "name": "Fylo — File Manager",
+          "name": "Fylo - File Manager",
           "description": null,
           "apkFileType": null,
           "appIconColor": "#3DDC84",
           "signatures": null,
           "targets": [
             {
-              "version": "1.9",
+              "version": "3.2",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -1488,7 +1519,7 @@
     },
     {
       "name": "Enable Pro",
-      "description": "Enables Pro",
+      "description": "Enables Pro features.",
       "default": true,
       "dependencies": [
         "BytecodePatch"
@@ -1503,7 +1534,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "6.6 build 016",
+              "version": "6.6 build 029",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -2268,6 +2299,32 @@
       "options": []
     },
     {
+      "name": "Unlock Photok Pro",
+      "description": "Unlocks Photok Pro features.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "dev.leonlatsch.photok",
+          "name": "Photok",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#3F51B5",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "3.11.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Unlock Premium",
       "description": "Unlocks Ppremium",
       "default": true,
@@ -2473,7 +2530,7 @@
     {
       "name": "Unlock RevenueCat",
       "description": "Premium patch for apps that use RevenueCat",
-      "default": true,
+      "default": false,
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
