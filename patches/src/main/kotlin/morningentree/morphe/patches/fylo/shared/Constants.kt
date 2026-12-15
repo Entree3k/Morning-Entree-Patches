@@ -5,11 +5,11 @@ import app.morphe.patcher.patch.Compatibility
 
 internal object Constants {
     val COMPATIBILITY = Compatibility(
-        name = "Fylo — File Manager",
+        name = "Fylo - File Manager",
         packageName = "com.aeroloom.fylofilemanager",
         appIconColor = 0x3DDC84,
         targets = listOf(
-            AppTarget("1.9"),
+            AppTarget("3.2")
         ),
     )
 }

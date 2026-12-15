@@ -1,5 +1,6 @@
 package morningentree.morphe.patches.smartlauncher.pro
 
+import app.morphe.patcher.extensions.InstructionExtensions.addInstruction
 import app.morphe.patcher.extensions.InstructionExtensions.addInstructionsWithLabels
 import app.morphe.patcher.extensions.InstructionExtensions.getInstruction
 import app.morphe.patcher.extensions.InstructionExtensions.instructions
@@ -17,19 +18,32 @@ private fun FieldReference.descriptor() = "$definingClass->$name:$type"
 private fun Method.descriptor() =
     "$definingClass->$name(${parameterTypes.joinToString("")})$returnType"
 
+/**
+ * Smart Launcher keeps its Pro state in the PurchasableItems holder: one local boolean per
+ * product ("unlockpro", "lifetime", ...). At the end of the holder's static initializer the
+ * lifetime item is set to true through its own setter and the
+ * "ginlemon.action.hasPremiumAccessChanged" broadcast is fired, so every consumer (feature
+ * gates, the licence provider used by other apps, the widgets) sees a consistent Pro state.
+ *
+ * Play Billing then refreshes the licence: for a sideloaded build it returns no purchases and
+ * the refresh revokes the local licence, clearing Pro again. The refresh's revoke flag is
+ * forced to false, so the state set above survives. The purchase flow itself is untouched.
+ */
 @Suppress("unused")
 val enableProPatch = bytecodePatch(
     name = "Enable Pro",
-    description = "Enables Pro",
+    description = "Enables Pro features.",
 ) {
     compatibleWith(Constants.COMPATIBILITY)
 
+    // The app exits at start when its signature is not the original one.
     dependsOn(disableSignatureCheckPatch)
 
     execute {
         PurchaseItemsCtor.apply {
             val sputInstr = method.getInstruction<Instruction21c>(instructionMatches[2].index)
-            val lifetimeField = sputInstr.getReference<FieldReference>()!!
+            val lifetimeField = sputInstr.getReference<FieldReference>()
+                ?: throw PatchException("Could not resolve the lifetime purchase item field.")
             val purchasableItemType = lifetimeField.type
 
             var itemGetMethod: Method? = null
@@ -75,6 +89,14 @@ val enableProPatch = bytecodePatch(
                 """.trimIndent(),
                 ExternalLabel("end", method.instructions.last()),
             )
+        }
+
+        LicenseRefreshFingerprint.apply {
+            val revokeParam = method.implementation!!.registerCount -
+                method.parameterTypes.size + method.parameterTypes.map { it.toString() }.indexOf("Z")
+            // 6.6 build 029 put the flag in v18, which const/4 cannot address (rule 11), so const/16.
+            val const = if (revokeParam < 16) "const/4" else "const/16"
+            method.addInstruction(0, "$const v$revokeParam, 0x0")
         }
     }
 }

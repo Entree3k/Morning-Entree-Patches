@@ -8,6 +8,6 @@ internal object Constants {
         name = "AIO Launcher",
         packageName = "ru.execbit.aiolauncher",
         appIconColor = 0x263238,
-        targets = listOf(AppTarget("7.4.2")),
+        targets = listOf(AppTarget("7.6.4")),
     )
 }

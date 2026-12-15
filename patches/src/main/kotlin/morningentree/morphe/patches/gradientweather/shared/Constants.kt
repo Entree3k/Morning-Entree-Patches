@@ -9,7 +9,7 @@ internal object Constants {
         packageName = "com.subtlesignals.gradientweather",
         appIconColor = 0x6C7BFF,
         targets = listOf(
-            AppTarget("1.1.1"),
+            AppTarget("1.3.6"),
         ),
     )
 }

@@ -9,7 +9,7 @@ internal object Constants {
         packageName = "com.shahzaman.pricetracker",
         appIconColor = 0xDE5C53,
         targets = listOf(
-            AppTarget("2.2.1"),
+            AppTarget("2.7.1"),
         ),
     )
 }
