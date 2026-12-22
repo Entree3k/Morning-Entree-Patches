@@ -9,7 +9,26 @@ Patches for learning
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.22.0](https://github.com/Entree3k/Morning-Entree-Patches/releases/tag/v1.22.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;131 patches total
+> **[v1.25.0](https://github.com/Entree3k/Morning-Entree-Patches/releases/tag/v1.25.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;151 patches total
+<details open>
+<summary>📦 Ground News&nbsp;&nbsp;•&nbsp;&nbsp;5 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 5.3.0 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [AMOLED dark theme](#amoled-dark-theme) | Replaces the dark theme background with pure black. |  |
+| [Disable tracking](#disable-tracking) | Stops usage analytics and crash reporting. |  |
+| [Remove article ads](#remove-article-ads) | Blocks advertising hosts in the in-app article browser. |  |
+| [Remove promotions](#remove-promotions) | Removes subscription promotions from the main screen. |  |
+| [Unlock premium](#unlock-premium) | Unlocks premium features. |  |
+
+</details>
+
 <details open>
 <summary>📦 Gboard&nbsp;&nbsp;•&nbsp;&nbsp;7 patches</summary>
 <br>
@@ -59,6 +78,50 @@ Patches for learning
 </details>
 
 <details open>
+<summary>📦 Showly&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 3.73.0 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Disable analytics](#disable-analytics) | Stops Firebase Analytics, Crashlytics and Sessions, Play Billing diagnostics, Qonversion crash reports and Facebook attribution, advertising ID and install referrer collection, and Play Store update checks. Drops the permission to change network state. |  |
+| [Unlock premium](#unlock-premium) | Unlock premium |  |
+
+</details>
+
+<details open>
+<summary>📦 Action Launcher&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
+<br>
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Disable telemetry](#disable-telemetry) | Disables crash reporting. |  |
+| [Enable Premium](#enable-premium) | Unlocks the Plus features. |  |
+
+</details>
+
+<details open>
+<summary>📦 Niagara Launcher&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 1.16.40 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Disable telemetry](#disable-telemetry) | Disables analytics, tracking and crash reporting. |  |
+| [Enable Niagara Pro](#enable-niagara-pro) | Unlocks Pro |  |
+| [Enable Premium](#enable-premium) | Unlocks Niagara Pro |  |
+
+</details>
+
+<details open>
 <summary>📦 Smart AudioBook Player&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
@@ -74,27 +137,12 @@ Patches for learning
 </details>
 
 <details open>
-<summary>📦 Niagara Launcher&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
-<br>
-
-**🎯 Supported versions:**
-
-| 1.16.7 | 1.16.15 |
-| :---: | :---: |
-
-| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
-|----------|----------------|-----------|
-| [Enable Niagara Pro](#enable-niagara-pro) | Unlocks Pro |  |
-
-</details>
-
-<details open>
 <summary>📦 AIO Launcher&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
 **🎯 Supported versions:**
 
-| 7.4.2 |
+| 7.6.4 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
@@ -184,7 +232,7 @@ Patches for learning
 
 **🎯 Supported versions:**
 
-| 2.2.1 |
+| 2.7.1 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
@@ -229,7 +277,7 @@ Patches for learning
 
 **🎯 Supported versions:**
 
-| 1.1.1 |
+| 1.3.6 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
@@ -319,7 +367,7 @@ Patches for learning
 
 **🎯 Supported versions:**
 
-| 8.4.4 |
+| 8.9.0 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
@@ -370,6 +418,21 @@ Patches for learning
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Enable Premium](#enable-premium) | Unlocks MacroDroid Pro, Use With Spoof App Signature |  |
+
+</details>
+
+<details open>
+<summary>📦 Momentum&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 1.9.2-play |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Enable Premium](#enable-premium) | Unlocks Momentum Plus by forcing the RevenueCat "plus" entitlement check and app-wide Plus state true. |  |
 
 </details>
 
@@ -644,12 +707,12 @@ Patches for learning
 </details>
 
 <details open>
-<summary>📦 Fylo — File Manager&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<summary>📦 Fylo - File Manager&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
 **🎯 Supported versions:**
 
-| 1.9 |
+| 3.2 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
@@ -664,12 +727,12 @@ Patches for learning
 
 **🎯 Supported versions:**
 
-| 6.6 build 016 |
+| 6.6 build 029 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
-| [Enable Pro](#enable-pro) | Enables Pro |  |
+| [Enable Pro](#enable-pro) | Enables Pro features. |  |
 
 </details>
 
@@ -689,17 +752,34 @@ Patches for learning
 </details>
 
 <details open>
+<summary>📦 Wattpad&nbsp;&nbsp;•&nbsp;&nbsp;3 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 11.45.0 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [GmsCore support](#gmscore-support) | Signs in through GmsCore instead of Google Play Services. Requires GmsCore to be installed. |  |
+| [Hide ads](#hide-ads) | Hides ads |  |
+| [Unlock premium](#unlock-premium) | Unlocks Premium+. Paid stories still cost coins |  |
+
+</details>
+
+<details open>
 <summary>📦 Flud&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
 **🎯 Supported versions:**
 
-| 2.0.13-beta02 |
+| 2.2.2 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
-| [Remove Ads](#remove-ads) | Ad Free Flud |  |
+| [Remove Ads](#remove-ads) | Removes all ads in app |  |
 
 </details>
 
@@ -749,12 +829,27 @@ Patches for learning
 
 **🎯 Supported versions:**
 
-| 17.2.10 |
+| 17.6.0 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
-| [Unlock Elite](#unlock-elite) | Unlocks JEFIT Elite |  |
+| [Unlock Elite](#unlock-elite) | Unlocks JEFIT Elite features in app. |  |
+
+</details>
+
+<details open>
+<summary>📦 Photok&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 3.11.0 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Unlock Photok Pro](#unlock-photok-pro) | Unlocks Photok Pro features. |  |
 
 </details>
 
@@ -779,12 +874,12 @@ Patches for learning
 
 **🎯 Supported versions:**
 
-| 1.51.1 |
+| 1.53.2 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
-| [Unlock Premium](#unlock-premium) | Unlocks Automate Premium |  |
+| [Unlock Premium](#unlock-premium) | Removes the 30 running statement limit and unlocks Automate premium features. |  |
 
 </details>
 
@@ -794,12 +889,12 @@ Patches for learning
 
 **🎯 Supported versions:**
 
-| 4.8.6 |
+| 4.9.4 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
-| [Unlock Premium](#unlock-premium) | Unlocks Premium |  |
+| [Unlock Premium](#unlock-premium) | Unlocks ColorNote premium by forcing license validity and subscription checks to return true. |  |
 
 </details>
 
@@ -860,6 +955,21 @@ Patches for learning
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Unlock Pro](#unlock-pro) | Unlocks Pro Features |  |
+
+</details>
+
+<details open>
+<summary>📦 Splitwise&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 26.7.3 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Unlock Pro](#unlock-pro) | Unlocks Splitwise Pro |  |
 
 </details>
 
@@ -1610,6 +1720,37 @@ Patches for learning
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Unlock all questions](#unlock-all-questions) | Unlocks all exam questions |  |
+
+</details>
+
+<details open>
+<summary>📦 Symfonium&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 16.0.0 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Unlock premium](#unlock-premium) | Unlocks premium |  |
+
+</details>
+
+<details open>
+<summary>📦 what3words&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
+<br>
+
+**🎯 Supported versions:**
+
+| 5.11 |
+| :---: |
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Unlock premium](#unlock-premium) | Unlocks premium. Server Side Features not Included |  |
+| [Use Mapbox map](#use-mapbox-map) | Use Mapbox instead of Google Maps |  |
 
 </details>
 

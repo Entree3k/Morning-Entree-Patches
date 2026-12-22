@@ -1,3 +1,9 @@
+## [1.25.0](https://github.com/Entree3k/Morning-Entree-Patches/compare/v1.24.0...v1.25.0) (2026-12-22)
+
+### ✨ New Features
+
+* update ([d8807e3](https://github.com/Entree3k/Morning-Entree-Patches/commit/d8807e3395976fb23d65c371336d1ea694e11dc0))
+
 ## [1.22.0](https://github.com/Entree3k/Morning-Entree-Patches/compare/v1.21.0...v1.22.0) (2026-09-08)
 
 ### ✨ New Features

@@ -1,7 +1,37 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "1.22.0",
+  "version": "1.25.0",
   "patches": [
+    {
+      "name": "AMOLED dark theme",
+      "description": "Replaces the dark theme background with pure black.",
+      "default": true,
+      "dependencies": [
+        "ResourcePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.checkitt",
+          "name": "Ground News",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#111111",
+          "signatures": [
+            "2d064f962bf658ca5a445219e9fb3e1afbc4fcf9592148d011f8b638ec9e6507"
+          ],
+          "targets": [
+            {
+              "version": "5.3.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
     {
       "name": "Always incognito mode",
       "description": "Always opens Gboard in incognito mode to disable typing-history collection and personalization, while keeping clipboard and voice typing working in incognito.",
@@ -300,6 +330,34 @@
       "options": []
     },
     {
+      "name": "Disable analytics",
+      "description": "Stops Firebase Analytics, Crashlytics and Sessions, Play Billing diagnostics, Qonversion crash reports and Facebook attribution, advertising ID and install referrer collection, and Play Store update checks. Drops the permission to change network state.",
+      "default": true,
+      "dependencies": [
+        "ResourcePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.michaldrabik.showly2",
+          "name": "Showly",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#F44336",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "3.73.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Disable analytics & ad tracking",
       "description": "Turns off Firebase / Google Analytics collection and removes the advertising-ID and ad-services permissions. Blocks ad personalization and analytics opt-in without cutting off the app's legitimate network features. Pair with a host blocker to also stop the traffic.",
       "default": false,
@@ -313,6 +371,62 @@
       "default": false,
       "dependencies": [],
       "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable telemetry",
+      "description": "Disables crash reporting.",
+      "default": true,
+      "dependencies": [
+        "ResourcePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.actionlauncher.playstore",
+          "name": "Action Launcher",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#3DDC84",
+          "signatures": null,
+          "targets": [
+            {
+              "version": null,
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable telemetry",
+      "description": "Disables analytics, tracking and crash reporting.",
+      "default": true,
+      "dependencies": [
+        "ResourcePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "bitpit.launcher",
+          "name": "Niagara Launcher",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#9FCDFB",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "1.16.40",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
       "options": []
     },
     {
@@ -336,6 +450,36 @@
           "targets": [
             {
               "version": null,
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable tracking",
+      "description": "Stops usage analytics and crash reporting.",
+      "default": true,
+      "dependencies": [
+        "ResourcePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.checkitt",
+          "name": "Ground News",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#111111",
+          "signatures": [
+            "2d064f962bf658ca5a445219e9fb3e1afbc4fcf9592148d011f8b638ec9e6507"
+          ],
+          "targets": [
+            {
+              "version": "5.3.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -390,14 +534,33 @@
           "signatures": null,
           "targets": [
             {
-              "version": "1.16.7",
+              "version": "1.16.40",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
-            },
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Enable Premium",
+      "description": "Unlocks the Plus features.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "com.actionlauncher.playstore",
+          "name": "Action Launcher",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#3DDC84",
+          "signatures": null,
+          "targets": [
             {
-              "version": "1.16.15",
+              "version": null,
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -423,7 +586,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "7.4.2",
+              "version": "7.6.4",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -581,7 +744,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "2.2.1",
+              "version": "2.7.1",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -655,7 +818,9 @@
       "name": "Enable Premium",
       "description": "Unlocks Gradient Weather Premium. Use With Spoof Install Source",
       "default": true,
-      "dependencies": [],
+      "dependencies": [
+        "BytecodePatch"
+      ],
       "compatiblePackages": [
         {
           "packageName": "com.subtlesignals.gradientweather",
@@ -666,7 +831,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "1.1.1",
+              "version": "1.3.6",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -826,6 +991,7 @@
       "description": "Unlocks Ling Pro",
       "default": true,
       "dependencies": [
+        "RawResourcePatch",
         "RawResourcePatch"
       ],
       "compatiblePackages": [
@@ -838,7 +1004,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "8.4.4",
+              "version": "8.9.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -917,6 +1083,60 @@
           "targets": [
             {
               "version": "5.65.9",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Enable Premium",
+      "description": "Unlocks Momentum Plus by forcing the RevenueCat \"plus\" entitlement check and app-wide Plus state true.",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "shub39.momentum.play",
+          "name": "Momentum",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#E0553F",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "1.9.2-play",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Enable Premium",
+      "description": "Unlocks Niagara Pro",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "bitpit.launcher",
+          "name": "Niagara Launcher",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#9FCDFB",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "1.16.40",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -1468,14 +1688,14 @@
       "compatiblePackages": [
         {
           "packageName": "com.aeroloom.fylofilemanager",
-          "name": "Fylo — File Manager",
+          "name": "Fylo - File Manager",
           "description": null,
           "apkFileType": null,
           "appIconColor": "#3DDC84",
           "signatures": null,
           "targets": [
             {
-              "version": "1.9",
+              "version": "3.2",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -1488,7 +1708,7 @@
     },
     {
       "name": "Enable Pro",
-      "description": "Enables Pro",
+      "description": "Enables Pro features.",
       "default": true,
       "dependencies": [
         "BytecodePatch"
@@ -1503,7 +1723,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "6.6 build 016",
+              "version": "6.6 build 029",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -1537,6 +1757,36 @@
             },
             {
               "version": "161.0.726587057-downloadable",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "GmsCore support",
+      "description": "Signs in through GmsCore instead of Google Play Services. Requires GmsCore to be installed.",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "wp.wattpad",
+          "name": "Wattpad",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#FF500A",
+          "signatures": [
+            "012de45837d20561255a02bbc22334c1f681d01b366fe31bef418baf535903ef"
+          ],
+          "targets": [
+            {
+              "version": "11.45.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -1602,6 +1852,34 @@
           "values": null
         }
       ]
+    },
+    {
+      "name": "Hide ads",
+      "description": "Hides ads",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "wp.wattpad",
+          "name": "Wattpad",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#FF500A",
+          "signatures": [
+            "012de45837d20561255a02bbc22334c1f681d01b366fe31bef418baf535903ef"
+          ],
+          "targets": [
+            {
+              "version": "11.45.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
     },
     {
       "name": "Network privacy",
@@ -1692,7 +1970,7 @@
     },
     {
       "name": "Remove Ads",
-      "description": "Ad Free Flud",
+      "description": "Removes all ads in app",
       "default": true,
       "dependencies": [],
       "compatiblePackages": [
@@ -1700,19 +1978,12 @@
           "packageName": "com.delphicoder.flud",
           "name": "Flud",
           "description": null,
-          "apkFileType": "APKS",
+          "apkFileType": "XAPK",
           "appIconColor": "#F16522",
           "signatures": null,
           "targets": [
             {
-              "version": null,
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "2.0.13-beta02",
+              "version": "2.2.2",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -1739,6 +2010,36 @@
           "targets": [
             {
               "version": "1.4.22",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove article ads",
+      "description": "Blocks advertising hosts in the in-app article browser.",
+      "default": true,
+      "dependencies": [
+        "RawResourcePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.checkitt",
+          "name": "Ground News",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#111111",
+          "signatures": [
+            "2d064f962bf658ca5a445219e9fb3e1afbc4fcf9592148d011f8b638ec9e6507"
+          ],
+          "targets": [
+            {
+              "version": "5.3.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -1804,6 +2105,34 @@
           "targets": [
             {
               "version": null,
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove promotions",
+      "description": "Removes subscription promotions from the main screen.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "com.checkitt",
+          "name": "Ground News",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#111111",
+          "signatures": [
+            "2d064f962bf658ca5a445219e9fb3e1afbc4fcf9592148d011f8b638ec9e6507"
+          ],
+          "targets": [
+            {
+              "version": "5.3.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -2243,7 +2572,7 @@
     },
     {
       "name": "Unlock Elite",
-      "description": "Unlocks JEFIT Elite",
+      "description": "Unlocks JEFIT Elite features in app.",
       "default": true,
       "dependencies": [],
       "compatiblePackages": [
@@ -2251,12 +2580,38 @@
           "packageName": "je.fit",
           "name": "JEFIT",
           "description": null,
-          "apkFileType": null,
+          "apkFileType": "XAPK",
           "appIconColor": "#0B6FB8",
           "signatures": null,
           "targets": [
             {
-              "version": "17.2.10",
+              "version": "17.6.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock Photok Pro",
+      "description": "Unlocks Photok Pro features.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "dev.leonlatsch.photok",
+          "name": "Photok",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#3F51B5",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "3.11.0",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -2295,7 +2650,7 @@
     },
     {
       "name": "Unlock Premium",
-      "description": "Unlocks Automate Premium",
+      "description": "Removes the 30 running statement limit and unlocks Automate premium features.",
       "default": true,
       "dependencies": [],
       "compatiblePackages": [
@@ -2303,19 +2658,12 @@
           "packageName": "com.llamalab.automate",
           "name": "Automate",
           "description": null,
-          "apkFileType": null,
+          "apkFileType": "APK",
           "appIconColor": "#7CB342",
           "signatures": null,
           "targets": [
             {
-              "version": null,
-              "versionCodes": null,
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "1.51.1",
+              "version": "1.53.2",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -2328,7 +2676,7 @@
     },
     {
       "name": "Unlock Premium",
-      "description": "Unlocks Premium",
+      "description": "Unlocks ColorNote premium by forcing license validity and subscription checks to return true.",
       "default": true,
       "dependencies": [
         "ResourcePatch"
@@ -2343,7 +2691,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "4.8.6",
+              "version": "4.9.4",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
@@ -2471,9 +2819,35 @@
       "options": []
     },
     {
+      "name": "Unlock Pro",
+      "description": "Unlocks Splitwise Pro",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "com.Splitwise.SplitwiseMobile",
+          "name": "Splitwise",
+          "description": null,
+          "apkFileType": null,
+          "appIconColor": "#1CC29F",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "26.7.3",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Unlock RevenueCat",
       "description": "Premium patch for apps that use RevenueCat",
-      "default": true,
+      "default": false,
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -3327,6 +3701,173 @@
           "targets": [
             {
               "version": "1.0.10",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium",
+      "description": "Unlocks premium features.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "com.checkitt",
+          "name": "Ground News",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#111111",
+          "signatures": [
+            "2d064f962bf658ca5a445219e9fb3e1afbc4fcf9592148d011f8b638ec9e6507"
+          ],
+          "targets": [
+            {
+              "version": "5.3.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium",
+      "description": "Unlock premium",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch",
+        "ResourcePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.michaldrabik.showly2",
+          "name": "Showly",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#F44336",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "3.73.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium",
+      "description": "Unlocks premium",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "app.symfonik.music.player",
+          "name": "Symfonium",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#E22728",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "16.0.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium",
+      "description": "Unlocks Premium+. Paid stories still cost coins",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "wp.wattpad",
+          "name": "Wattpad",
+          "description": null,
+          "apkFileType": "APKS",
+          "appIconColor": "#FF500A",
+          "signatures": [
+            "012de45837d20561255a02bbc22334c1f681d01b366fe31bef418baf535903ef"
+          ],
+          "targets": [
+            {
+              "version": "11.45.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock premium",
+      "description": "Unlocks premium. Server Side Features not Included",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "com.what3words.android",
+          "name": "what3words",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#0A3049",
+          "signatures": [
+            "5a18dc1e9dc2d3f3c752555fe5ec840ee11d7ac236cfe2b4c8b24669caa63412"
+          ],
+          "targets": [
+            {
+              "version": "5.11",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Use Mapbox map",
+      "description": "Use Mapbox instead of Google Maps",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "com.what3words.android",
+          "name": "what3words",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#0A3049",
+          "signatures": [
+            "5a18dc1e9dc2d3f3c752555fe5ec840ee11d7ac236cfe2b4c8b24669caa63412"
+          ],
+          "targets": [
+            {
+              "version": "5.11",
               "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
