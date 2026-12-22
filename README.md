@@ -9,7 +9,7 @@ Patches for learning
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.24.0](https://github.com/Entree3k/Morning-Entree-Patches/releases/tag/v1.24.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;133 patches total
+> **[v1.22.0](https://github.com/Entree3k/Morning-Entree-Patches/releases/tag/v1.22.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;131 patches total
 <details open>
 <summary>📦 Gboard&nbsp;&nbsp;•&nbsp;&nbsp;7 patches</summary>
 <br>
@@ -94,7 +94,7 @@ Patches for learning
 
 **🎯 Supported versions:**
 
-| 7.6.4 |
+| 7.4.2 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
@@ -184,7 +184,7 @@ Patches for learning
 
 **🎯 Supported versions:**
 
-| 2.7.1 |
+| 2.2.1 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
@@ -229,7 +229,7 @@ Patches for learning
 
 **🎯 Supported versions:**
 
-| 1.3.6 |
+| 1.1.1 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
@@ -319,7 +319,7 @@ Patches for learning
 
 **🎯 Supported versions:**
 
-| 8.9.0 |
+| 8.4.4 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
@@ -370,21 +370,6 @@ Patches for learning
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Enable Premium](#enable-premium) | Unlocks MacroDroid Pro, Use With Spoof App Signature |  |
-
-</details>
-
-<details open>
-<summary>📦 Momentum&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
-<br>
-
-**🎯 Supported versions:**
-
-| 1.9.2-play |
-| :---: |
-
-| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
-|----------|----------------|-----------|
-| [Enable Premium](#enable-premium) | Unlocks Momentum Plus by forcing the RevenueCat "plus" entitlement check and app-wide Plus state true. |  |
 
 </details>
 
@@ -659,12 +644,12 @@ Patches for learning
 </details>
 
 <details open>
-<summary>📦 Fylo - File Manager&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<summary>📦 Fylo — File Manager&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
 
 **🎯 Supported versions:**
 
-| 3.2 |
+| 1.9 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
@@ -679,12 +664,12 @@ Patches for learning
 
 **🎯 Supported versions:**
 
-| 6.6 build 029 |
+| 6.6 build 016 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
-| [Enable Pro](#enable-pro) | Enables Pro features. |  |
+| [Enable Pro](#enable-pro) | Enables Pro |  |
 
 </details>
 
@@ -770,21 +755,6 @@ Patches for learning
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
 | [Unlock Elite](#unlock-elite) | Unlocks JEFIT Elite |  |
-
-</details>
-
-<details open>
-<summary>📦 Photok&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
-<br>
-
-**🎯 Supported versions:**
-
-| 3.11.0 |
-| :---: |
-
-| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
-|----------|----------------|-----------|
-| [Unlock Photok Pro](#unlock-photok-pro) | Unlocks Photok Pro features. |  |
 
 </details>
 

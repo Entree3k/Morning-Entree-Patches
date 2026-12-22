@@ -8,11 +8,10 @@ internal object Constants {
     val COMPATIBILITY = Compatibility(
         name = "Flud",
         packageName = "com.delphicoder.flud",
-        apkFileType = ApkFileType.APKS,
+        apkFileType = ApkFileType.XAPK,
         appIconColor = 0xF16522,
         targets = listOf(
-            AppTarget(null),
-            AppTarget("2.0.13-beta02"),
+            AppTarget("2.2.2"),
         ),
     )
 }

@@ -29,13 +29,17 @@ private val stripAdIdPatch = resourcePatch {
 @Suppress("unused")
 val unlockPremiumPatch = bytecodePatch(
     name = "Unlock Premium",
-    description = "Unlocks Premium",
+    description = "Unlocks ColorNote premium by forcing license validity and subscription checks to return true.",
     default = true,
 ) {
     compatibleWith(Constants.COMPATIBILITY)
     dependsOn(stripAdIdPatch)
 
     execute {
+        // Primary: license validity check -> always true.
         IsPremiumFingerprint.method.returnEarly(true)
+
+        // Belt-and-suspenders: isSubscribed() -> always true.
+        IsSubscribedFingerprint.method.returnEarly(true)
     }
 }

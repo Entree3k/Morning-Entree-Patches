@@ -8,7 +8,7 @@ import morningentree.morphe.util.returnEarly
 @Suppress("unused")
 val unlockElitePatch = bytecodePatch(
     name = "Unlock Elite",
-    description = "Unlocks JEFIT Elite",
+    description = "Unlocks JEFIT Elite features in app.",
 ) {
     compatibleWith(Constants.COMPATIBILITY)
 

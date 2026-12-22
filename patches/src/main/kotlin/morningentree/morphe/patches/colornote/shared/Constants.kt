@@ -10,6 +10,6 @@ internal object Constants {
         packageName = "com.socialnmobile.dictapps.notepad.color.note",
         appIconColor = 0xF2C200,
         apkFileType = ApkFileType.APK,
-        targets = listOf(AppTarget("4.8.6")),
+        targets = listOf(AppTarget("4.9.4")),
     )
 }
