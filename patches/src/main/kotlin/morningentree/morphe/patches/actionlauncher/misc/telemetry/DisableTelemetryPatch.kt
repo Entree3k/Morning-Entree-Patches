@@ -45,11 +45,11 @@ private val disableTelemetryManifestPatch = resourcePatch {
     }
 }
 
-/**
- * Action Launcher reports crashes and non-fatals through Crashlytics: its own logger calls
- * FirebaseCrashlytics.log(String) and recordException(Throwable). Both return at once here, and the
- * manifest switch stops the automatic crash/session collection. The launcher itself is untouched.
- */
+// Ported from heval99/Heval-Morphe-Patches (GPL-3.0).
+// https://github.com/heval99/Heval-Morphe-Patches
+// Copyright (C) 2026 heval99 and contributors
+// Modified by Entree3k for Morning Entree Patches, December 2026.
+
 @Suppress("unused")
 val disableTelemetryPatch = bytecodePatch(
     name = "Disable telemetry",
